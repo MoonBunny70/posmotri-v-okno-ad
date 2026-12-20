@@ -159,6 +159,12 @@ ol {
   align-items: flex-start;
 }
 
+.search-form__submit-button {
+  min-width: 194px;
+  min-height: 34px;
+  align-self: flex-end;
+}
+
 .search-form__label {
   display: flex;
   align-items: center;
@@ -224,7 +230,6 @@ ol {
   margin-bottom: 5px;
 }
 
-
 .visually-hidden {
   position: absolute;
   inline-size: 1px;
@@ -235,3 +240,36 @@ ol {
   white-space: nowrap;
 }
 
+.button {
+  padding: 0;
+  border: 1px solid #fff;
+  color: #fff;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.button:hover {
+  text-decoration: underline;
+}
+
+.button:active {
+  background-color: #545050;
+}
+
+.button:focus {
+  outline: none;
+}
+
+.button:focus-visible {
+  outline: 1px solid #fff;
+  outline-offset: 2px;
+}
+
+.more-button {
+  width: 100%;
+  min-height: 34px;
+}
