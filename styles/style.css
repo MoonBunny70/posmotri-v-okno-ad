@@ -297,3 +297,9 @@ ol {
   width: 100%;
   min-height: 34px;
 }
+
+.search-form__label,
+.content__card-link,
+.button {
+  cursor: pointer;
+}
